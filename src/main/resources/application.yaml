@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: llm-gateway
+llm:
+  gateway:
+    fast-fail: false
